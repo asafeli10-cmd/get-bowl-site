@@ -1,0 +1,6 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": { "namespace": "android_app", "package_name": "com.elisgroup.bowl", "sha256_cert_fingerprints": ["50:A7:03:A6:09:DE:BB:A0:54:5E:A1:15:56:32:A2:F5:68:FC:BD:1E:C1:AD:C5:D1:17:16:35:40:EC:E0:8E:24","F9:AA:D7:CA:9F:04:41:A3:04:25:46:CB:76:AC:DA:95:55:6C:31:C2:25:B8:24:9D:A2:13:09:B1:02:D9:E0:E1","C6:4B:3F:14:37:21:0E:A0:96:C0:AD:68:6A:D9:FB:7E:EB:E8:D1:89:0D:2A:68:FE:89:69:45:C5:29:41:15:0C","E1:1C:A4:CB:2E:81:2C:BE:CF:CE:39:DC:1E:03:FB:89:16:70:64:2A:01:79:BC:F2:A9:00:B4:67:42:65:65:4A"] }
+  }
+]
