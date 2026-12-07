@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "U56H2ST3HW.com.elisgroup.bowl",
+        "appIDs": ["U56H2ST3HW.com.elisgroup.bowl"],
+        "paths": ["/plaid/oauth", "/plaid/oauth/*"],
+        "components": [{ "/": "/plaid/oauth", "comment": "Plaid OAuth return" }, { "/": "/plaid/oauth/*" }]
+      }
+    ]
+  }
+}
